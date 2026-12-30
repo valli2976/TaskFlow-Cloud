@@ -1,0 +1,11 @@
+node_modules/
+.expo/
+.venv/
+__pycache__/
+*.pyc
+*.db
+.env
+.DS_Store
+
+.env.*
+!.env.example
